@@ -26,7 +26,7 @@ namespace caf
       
       float Evis = -999.;    ///< Visible energy in voxels corresponding to this shower
       
-      float qual = NaN;      ///< Reco-specific quality metric (for istance trackScore value) 
+      float qual = NaN;      ///< Reco-specific quality metric (for instance trackScore value) 
 
       float len_cm   = NaN;  ///< Shower length [cm]. The definition is reco-dependent; consult the documentation of the specific reconstruction algorithm (e.g. Pandora, SPINE) for its exact meaning before use.
       

@@ -43,7 +43,7 @@ namespace caf
       /// - **Beam Width (TGT location):** the MTGTDS device contains the readout voltages of
       ///   horizontal and vertical wires (206 values, 48 horizontal + 48 vertical + additional values).
       ///   The horizontal and vertical spread of the beam is obtained from a gaussian fit of the voltages
-      ///   as function of the wire postion
+      ///   as a function of the wire position
       ///@{
       bool                 ismc;      ///< data or simulated beam pulse?
 

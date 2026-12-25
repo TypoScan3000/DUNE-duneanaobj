@@ -73,7 +73,7 @@ namespace caf
        float       E         = NaN; ///< True energy [GeV]
        SRVector3D  vtx;             ///< Interaction vertex position in detector coord. [cm]
        SRVector3D  momentum;        ///< Neutrino three-momentum
-       bool  isvtxcont = false;     ///< Is true vertex is within detector?  If not, might be a rock particle or cosmic
+       bool  isvtxcont = false;     ///< Is true vertex within detector?  If not, might be a rock particle or cosmic
 
        float time         = NaN;    ///< True interaction time
        float bjorkenX     = NaN;    ///< Bjorken x = (k-k')^2/(2*p.q) = Q^2/(2*Mnuc*q0) [Dimensionless]
